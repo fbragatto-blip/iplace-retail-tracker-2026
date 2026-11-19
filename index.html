@@ -814,11 +814,11 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
       <div class="stat-lbl">AA Aprovado</div>
     </div>
     <div class="stat-card" style="border-top: 3px solid var(--blue);">
-      <div class="stat-num" style="color:var(--blue);" id="st-val">2</div>
+      <div class="stat-num" style="color:var(--blue);" id="st-val">0</div>
       <div class="stat-lbl">Em Validação Apple</div>
     </div>
     <div class="stat-card" style="border-top: 3px solid var(--purple);">
-      <div class="stat-num" style="color:var(--purple-dark);" id="st-adeq">7</div>
+      <div class="stat-num" style="color:var(--purple-dark);" id="st-adeq">9</div>
       <div class="stat-lbl">Em Adequação iPlace</div>
     </div>
     <div class="stat-card" style="border-top: 3px solid var(--red);">
@@ -892,8 +892,7 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
         🔹 Refit 2026
       </div>
       <div style="color: var(--text-sec); flex: 1; line-height: 1.65;">
-        • <strong>2 em validação Apple:</strong> Barra Shopping Sul e Riosul Shopping.<br>
-        • <strong>5 em adequação iPlace:</strong> Shopping Recife, Rio Mar Fortaleza, Riomar Recife, Shopping Leblon e Iguatemi Fortaleza (informar previsões).<br>
+        • <strong>7 em adequação iPlace:</strong> Barra Shopping Sul (substituir lightbox do logo por preta), Riosul (correções de 17/11), Shopping Recife, Rio Mar Fortaleza, Riomar Recife, Shopping Leblon e Iguatemi Fortaleza (informar previsões).<br>
         • <strong>1 confirmar abertura iPlace:</strong> Boulevard Belém (TOD era 12/11 ➔ pendente confirmação).<br>
         • <strong>1 AA pendente iPlace:</strong> Salvador Shopping (enviar fotos e docs imediatamente).<br>
         • <strong>7 pré-abertura:</strong> Caxias (16/11), Beira Mar (26/11), Villa Romana (29/11), Amazonas (04/12), Park Brasília (08/12) + Brasília Shopping e Manauara (a confirmar).
@@ -915,8 +914,8 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
     <select class="filter-select" id="status-filter" onchange="applyFilters()">
       <option value="">Todos os Status AA</option>
       <option value="AA Aprovado">AA Aprovado (2)</option>
-      <option value="Em validação Apple">Em validação Apple (2)</option>
-      <option value="Em adequação iPlace">Em adequação iPlace (7)</option>
+      <option value="Em validação Apple">Em validação Apple (0)</option>
+      <option value="Em adequação iPlace">Em adequação iPlace (9)</option>
       <option value="Confirmar Abertura (iPlace)">Confirmar Abertura (iPlace) (1)</option>
       <option value="AA pendente">AA pendente (Loja Aberta) (1)</option>
       <option value="Pré-Abertura">Pré-Abertura (7)</option>
@@ -927,8 +926,8 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
       <option value="uy_25">🔸 2025 / UY (4 lojas)</option>
       <option value="refit26">🔹 Refit 2026 (16 lojas)</option>
       <option value="approved">AA Aprovado (2 lojas)</option>
-      <option value="validacao">Em Validação Apple (2 lojas)</option>
-      <option value="adequacao">Em Adequação iPlace (7 lojas)</option>
+      <option value="validacao">Em Validação Apple (0 lojas)</option>
+      <option value="adequacao">Em Adequação iPlace (9 lojas)</option>
       <option value="confirmar">Confirmar Abertura (1 loja)</option>
       <option value="open_no_aa">Aberta sem envio de AA (1 loja)</option>
       <option value="pre_opening">Inaugurações Nov & Dez (7 lojas)</option>
@@ -953,10 +952,10 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
       <span class="pipe-dot" style="background:var(--green);"></span> AA Aprovado <span class="chip-badge">2</span>
     </div>
     <div class="pipe-chip" onclick="setQuickFilter('validacao')" id="chip-validacao">
-      <span class="pipe-dot" style="background:var(--blue);"></span> Em Validação Apple <span class="chip-badge">2</span>
+      <span class="pipe-dot" style="background:var(--blue);"></span> Em Validação Apple <span class="chip-badge">0</span>
     </div>
     <div class="pipe-chip" onclick="setQuickFilter('adequacao')" id="chip-adequacao">
-      <span class="pipe-dot" style="background:var(--purple);"></span> Em adequação iPlace <span class="chip-badge">7</span>
+      <span class="pipe-dot" style="background:var(--purple);"></span> Em adequação iPlace <span class="chip-badge">9</span>
     </div>
     <div class="pipe-chip" onclick="setQuickFilter('confirmar')" id="chip-confirmar">
       <span class="pipe-dot" style="background:var(--red);"></span> Confirmar Abertura <span class="chip-badge">1</span>
@@ -1100,21 +1099,15 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
         <p class="card-desc" style="margin-bottom: 10px;">Lojas abertas, validações e adequações:</p>
         
         <div style="display: flex; flex-direction: column; gap: 8px; flex: 1;">
-          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 10px;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 11.5px;">2 em Validação Apple</div>
-            <div style="font-size: 11px; color: #1e3a8a; margin-top: 2px;">
-              • <strong>Barra Shopping Sul:</strong> Retorno iPlace 04/11 ➔ Submetido Mia 05/11.<br>
-              • <strong>Riosul Shopping:</strong> Enviado iPlace 11/11 ➔ Submetido Mia 12/11.
-            </div>
-          </div>
-
           <div style="background: #fff7ed; border: 1px solid #fed7aa; border-radius: 8px; padding: 10px;">
-            <div style="font-weight: 700; color: #9a3412; font-size: 11.5px;">5 em Adequação iPlace</div>
+            <div style="font-weight: 700; color: #9a3412; font-size: 11.5px;">7 em Adequação iPlace</div>
             <div style="font-size: 11px; color: #7c2d12; margin-top: 2px;">
-              • <strong>Shopping Recife:</strong> Em adequação de A0 ➔ Previsão pendente.<br>
-              • <strong>Rio Mar Fortaleza:</strong> Não aprovado 06/10 (alarmes APR, gráficos e fotos acessórios).<br>
-              • <strong>Riomar Recife:</strong> Não aprovado 10/11 (logo fachada, gráficos, iluminação, alarmes, parede) ➔ Previsão pendente.<br>
-              • <strong>Shopping Leblon:</strong> Não aprovado 10/11 (gráficos mesa, keynote, A0) ➔ Previsão pendente.<br>
+              • <strong>Barra Shopping Sul:</strong> Miami 18/11 ➔ substituir lightbox do logo AAR por preta (assinatura branca). iPlace questionou em 19/11 ➔ alinhar prazo.<br>
+              • <strong>Riosul Shopping:</strong> Não aprovado 13/11 e 16/11 (fotos, preçário, acessórios ATV, logo no caixa, ShopperTrak) ➔ correções enviadas 17/11.<br>
+              • <strong>Shopping Recife:</strong> Ajustes de A0 ➔ iPlace informou conclusão em 17/11; aguardando fotos.<br>
+              • <strong>Rio Mar Fortaleza:</strong> Reenviado 06/11 (revisão local: A3, alarmes APR, acessórios) ➔ fotos em alguns dias.<br>
+              • <strong>Riomar Recife:</strong> Não aprovado 10/11 + Miami 16/11 (remover prateleira acima da TV) ➔ Previsão pendente.<br>
+              • <strong>Shopping Leblon:</strong> Miami sem comentários adicionais; pendentes correções locais e A0 nas juntas de vidro ➔ Previsão pendente.<br>
               • <strong>Shopping Iguatemi Fortaleza:</strong> Não aprovado 10/11 (logo fachada, gráficos, iluminação, A0, easel) ➔ Previsão pendente.
             </div>
           </div>
@@ -1203,8 +1196,8 @@ const RAW_DATA = [
     round: 1,
     sub1: "21/08/2026",
     subUlt: "11/11/2026",
-    subMia: "27/08/2026",
-    fbMia: "28/08/2026",
+    subMia: "13/11/2026",
+    fbMia: "13/11/2026",
     fbIp: "13/11/2026",
     retIp: "11/11/2026",
     appAA: "13/11/2026",
@@ -1226,14 +1219,14 @@ const RAW_DATA = [
     round: 2,
     sub1: "19/06/2026",
     subUlt: "12/11/2026",
-    subMia: "12/11/2026",
-    fbMia: "28/09/2026",
-    fbIp: "30/09/2026",
-    retIp: "12/11/2026",
+    subMia: "18/11/2026",
+    fbMia: "19/11/2026",
+    fbIp: "19/11/2026",
+    retIp: "19/11/2026",
     appAA: "19/11/2026",
     sffSub: "19/11/2026",
     sffApp: "",
-    notes: "AA aprovado pela Apple em 19/11 e SFF submetido em 19/11 — aguardando aprovação do SFF.",
+    notes: "Template atualizado submetido a Miami em 18/11 — AA aprovado pela Apple em 19/11. SFF submetido pela iPlace em 19/11 (documentação corrigida reenviada no mesmo dia) — aguardando aprovação do SFF.",
     statusClass: "badge-green",
     noteClass: "neutral",
     category: "approved"
@@ -1244,45 +1237,45 @@ const RAW_DATA = [
     id: "481804",
     name: "IPLACE BARRA SHOPPING SUL",
     group: "Refit 2026",
-    resp: "Apple",
-    status: "Em validação Apple",
+    resp: "iPlace",
+    status: "Em adequação iPlace",
     tod: "11/07/2026",
     round: 1,
     sub1: "14/08/2026",
     subUlt: "04/11/2026",
-    subMia: "05/11/2026",
-    fbMia: "24/08/2026",
-    fbIp: "24/08/2026",
-    retIp: "04/11/2026",
+    subMia: "18/11/2026",
+    fbMia: "18/11/2026",
+    fbIp: "19/11/2026",
+    retIp: "19/11/2026",
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Retorno enviado pela iPlace em 04/11 e submetido para Miami em 05/11 — em validação Apple.",
-    statusClass: "badge-blue",
-    noteClass: "neutral",
-    category: "validacao"
+    notes: "Miami confirmou em 18/11: fachada cinza permitida para AAR, mas a lightbox do logo \"Revendedor Autorizado\" deve ser preta com assinatura Apple em branco — substituição obrigatória. Feedback enviado à iPlace em 19/11; iPlace questionou em 19/11 (SB/IDK aprovados indicam aplique cinza) — alinhar resposta e prazo de substituição.",
+    statusClass: "badge-adequacao",
+    noteClass: "adequacao",
+    category: "adequacao"
   },
   {
     id: "881687",
     name: "IPLACE RIOSUL SHOPPING",
     group: "Refit 2026",
-    resp: "Apple",
-    status: "Em validação Apple",
+    resp: "iPlace",
+    status: "Em adequação iPlace",
     tod: "23/09/2026",
     round: 1,
     sub1: "11/11/2026",
     subUlt: "11/11/2026",
     subMia: "12/11/2026",
-    fbMia: "",
-    fbIp: "",
-    retIp: "",
+    fbMia: "16/11/2026",
+    fbIp: "17/11/2026",
+    retIp: "17/11/2026",
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Enviado pela iPlace em 11/11 e submetido para Miami em 12/11 — em validação Apple.",
-    statusClass: "badge-blue",
-    noteClass: "neutral",
-    category: "validacao"
+    notes: "Submetido a Miami em 12/11 — não aprovado (Miami 13/11 e 16/11): fotos na horizontal (slides 12–15), preçário MacBook Neo, acessórios ATV, logo do parceiro no caixa muito alto e foto do ShopperTrak. Correções enviadas à iPlace em 17/11; iPlace confirmou os ajustes — previsão pendente.",
+    statusClass: "badge-adequacao",
+    noteClass: "adequacao",
+    category: "adequacao"
   },
 
   // ── 3. EM ADEQUAÇÃO IPLACE ──
@@ -1296,14 +1289,14 @@ const RAW_DATA = [
     round: 1,
     sub1: "21/08/2026",
     subUlt: "09/11/2026",
-    subMia: "24/08/2026",
-    fbMia: "25/08/2026",
-    fbIp: "09/11/2026",
-    retIp: "09/11/2026",
+    subMia: "09/11/2026",
+    fbMia: "09/11/2026",
+    fbIp: "13/11/2026",
+    retIp: "13/11/2026",
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Retorno enviado 09/11 — não aprovado pela Apple (informado 09/11). Pendente instalação de 1 A0 na vitrine e confirmar alinhamento de logos na fachada submetendo novas fotos — previsão 25/11.",
+    notes: "Material de 09/11 não aprovado (retorno Apple 09/11). Pendentes 1 A0 na vitrine (lado esquerdo; easel na vitrine oposta) e novas fotos frontais do alinhamento dos logos na fachada. iPlace confirmou em 13/11: A0 chega 24/11 e instalação 25/11.",
     statusClass: "badge-scheduled",
     noteClass: "scheduled",
     category: "adequacao"
@@ -1318,14 +1311,14 @@ const RAW_DATA = [
     round: 3,
     sub1: "31/10/2024",
     subUlt: "06/11/2026",
-    subMia: "27/10/2026",
-    fbMia: "22/09/2026",
+    subMia: "09/11/2026",
+    fbMia: "09/11/2026",
     fbIp: "09/11/2026",
-    retIp: "06/11/2026",
+    retIp: "16/11/2026",
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Retorno enviado 06/11 — não aprovado pela Apple (informado 09/11). Pendente ajuste de clearance — previsão pendente.",
+    notes: "Material de 06/11 não aprovado (retorno Apple 09/11) — clearance insuficiente. iPlace informou (12/11) que mover as mesas exigiria refazer o piso; proposta (13/11 e 16/11) de remover as antenas de alarme para atingir 1,50 m — aguardando decisão da diretoria iPlace Uruguai. Proposta ainda não submetida a Miami.",
     statusClass: "badge-adequacao",
     noteClass: "adequacao",
     category: "adequacao"
@@ -1342,12 +1335,12 @@ const RAW_DATA = [
     subUlt: "15/10/2026",
     subMia: "26/10/2026",
     fbMia: "27/10/2026",
-    fbIp: "27/10/2026",
-    retIp: "",
+    fbIp: "13/11/2026",
+    retIp: "17/11/2026",
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Em adequação iPlace (ajustes de A0) — previsão pendente.",
+    notes: "Em adequação iPlace (ajustes de A0). iPlace informou em 17/11 que as pendências seriam concluídas na mesma noite — aguardando fotos atualizadas.",
     statusClass: "badge-adequacao",
     noteClass: "adequacao",
     category: "adequacao"
@@ -1359,17 +1352,17 @@ const RAW_DATA = [
     resp: "iPlace",
     status: "Em adequação iPlace",
     tod: "09/09/2026",
-    round: 1,
+    round: 2,
     sub1: "06/10/2026",
-    subUlt: "06/10/2026",
+    subUlt: "06/11/2026",
     subMia: "",
     fbMia: "",
-    fbIp: "06/10/2026",
-    retIp: "",
+    fbIp: "13/11/2026",
+    retIp: "13/11/2026",
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "AA não aprovado (retorno 06/10): alarmes de APR em uso, correção no local dos gráficos de mesa e fotos de acessórios.",
+    notes: "Reenviado em 06/11 — em revisão local (não submetido a Miami): A3 não centralizado na mesa, alarmes APR não autorizados e faltam fotos de acessórios (A0 esclarecido: efeito de perspectiva). iPlace 13/11: alinhando entrega dos alarmes corretos; fotos ajustadas em alguns dias.",
     statusClass: "badge-adequacao",
     noteClass: "adequacao",
     category: "adequacao"
@@ -1384,14 +1377,14 @@ const RAW_DATA = [
     round: 1,
     sub1: "09/11/2026",
     subUlt: "09/11/2026",
-    subMia: "",
-    fbMia: "",
-    fbIp: "10/11/2026",
+    subMia: "10/11/2026",
+    fbMia: "16/11/2026",
+    fbIp: "11/11/2026",
     retIp: "",
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Enviado 09/11 — não aprovado pela Apple (informado 10/11): Pendente confirmação logo na fachada, ajustes gráficos de mesa, iluminação, alarmes APR e parede suja — previsão pendente.",
+    notes: "Submetido a Miami em 10/11 — não aprovado: logo na fachada (fotos adicionais), gráficos de mesa, iluminação, alarmes APR e parede suja (feedback repassado à iPlace 11/11). Miami 16/11: remover prateleira de acessórios acima da TV — previsão pendente.",
     statusClass: "badge-adequacao",
     noteClass: "adequacao",
     category: "adequacao"
@@ -1406,14 +1399,14 @@ const RAW_DATA = [
     round: 1,
     sub1: "09/11/2026",
     subUlt: "09/11/2026",
-    subMia: "",
-    fbMia: "",
-    fbIp: "10/11/2026",
+    subMia: "10/11/2026",
+    fbMia: "16/11/2026",
+    fbIp: "13/11/2026",
     retIp: "",
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Enviado 09/11 — não aprovado pela Apple (informado 10/11): Pendente ajustes de gráficos de mesa, keynote e confirmação do local do A0 — previsão pendente.",
+    notes: "Submetido a Miami em 10/11 — Miami sem comentários adicionais (12/11 e 16/11). Pendentes as correções da revisão local (placa AW features, clearance) e A0 centralizado nas juntas de vidro (repassado 13/11) — previsão pendente.",
     statusClass: "badge-adequacao",
     noteClass: "adequacao",
     category: "adequacao"
@@ -1428,14 +1421,14 @@ const RAW_DATA = [
     round: 1,
     sub1: "09/11/2026",
     subUlt: "09/11/2026",
-    subMia: "",
-    fbMia: "",
+    subMia: "10/11/2026",
+    fbMia: "10/11/2026",
     fbIp: "10/11/2026",
     retIp: "",
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Enviado 09/11 — não aprovado pela Apple (informado 10/11): Pendente instalação logo na fachada, ajustes gráficos de mesa, iluminação, confirmação local A0 vitrine e ajustar local easel — previsão pendente.",
+    notes: "Submetido a Miami em 10/11 — não aprovado (10/11): logo na fachada, gráficos de mesa, iluminação (luzes paralelas), A0 da vitrine e reposicionar easel. Feedback repassado à iPlace 10/11 — previsão pendente.",
     statusClass: "badge-adequacao",
     noteClass: "adequacao",
     category: "adequacao"
@@ -1615,7 +1608,7 @@ const RAW_DATA = [
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Data será alterada (sem confirmação / a definir).",
+    notes: "Mudança de ponto em negociação com o shopping (iPlace 18/11) — data de inauguração a definir.",
     statusClass: "badge-gray",
     noteClass: "neutral",
     category: "pre_opening"
