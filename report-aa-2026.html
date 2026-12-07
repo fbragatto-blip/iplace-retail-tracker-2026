@@ -806,7 +806,7 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
   <!-- 7 Clean Quadrants (20 = 1 + 3 + 7 + 1 + 1 + 7) -->
   <div class="hdr-stats">
     <div class="stat-card">
-      <div class="stat-num" id="st-total">20</div>
+      <div class="stat-num" id="st-total">19</div>
       <div class="stat-lbl">Total Lojas</div>
     </div>
     <div class="stat-card" style="border-top: 3px solid var(--green);">
@@ -818,19 +818,16 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
       <div class="stat-lbl">Em Validação Apple</div>
     </div>
     <div class="stat-card" style="border-top: 3px solid var(--purple);">
-      <div class="stat-num" style="color:var(--purple-dark);" id="st-adeq">9</div>
+      <div class="stat-num" style="color:var(--purple-dark);" id="st-adeq">8</div>
       <div class="stat-lbl">Em Adequação iPlace</div>
     </div>
-    <div class="stat-card" style="border-top: 3px solid var(--red);">
-      <div class="stat-num" style="color:var(--red);" id="st-conf">5</div>
-      <div class="stat-lbl">Confirmar Abertura</div>
-    </div>
+    
     <div class="stat-card" style="border-top: 3px solid var(--orange);">
-      <div class="stat-num" style="color:var(--orange);" id="st-open">0</div>
+      <div class="stat-num" style="color:var(--orange);" id="st-open">3</div>
       <div class="stat-lbl">Aberta s/ AA</div>
     </div>
     <div class="stat-card" style="border-top: 3px solid #64748b;">
-      <div class="stat-num" style="color:#64748b;" id="st-pre">3</div>
+      <div class="stat-num" style="color:#64748b;" id="st-pre">5</div>
       <div class="stat-lbl">Pré-Abertura</div>
     </div>
   </div>
@@ -839,10 +836,10 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
 <!-- ══════════════ TAB NAVIGATION ══════════════ -->
 <nav class="nav-tabs">
   <button class="tab-btn active" onclick="switchTab('all')" id="tab-all">
-    Consolidado Geral <span class="tab-count">20</span>
+    Consolidado Geral <span class="tab-count">19</span>
   </button>
   <button class="tab-btn" onclick="switchTab('refit26')" id="tab-refit26">
-    Refit 2026 <span class="tab-count">16</span>
+    Refit 2026 <span class="tab-count">15</span>
   </button>
   <button class="tab-btn" onclick="switchTab('aa25')" id="tab-aa25">
     AA 2025 & Uruguay <span class="tab-count">4</span>
@@ -886,16 +883,15 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
       </div>
     </div>
 
-    <!-- Refit 2026 -->
+        <!-- Refit 2026 -->
     <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px; display: flex; flex-direction: column;">
       <div style="font-weight: 800; color: #0369a1; margin-bottom: 6px; font-size: 12px;">
-        🔹 Refit 2026
+        🔹 Refit 2026 (15 lojas)
       </div>
       <div style="color: var(--text-sec); flex: 1; line-height: 1.65;">
-                • <strong>8 em adequação iPlace:</strong> Barra Shopping Sul (substituir lightbox do logo por preta), Riosul (correções de 17/11), Shopping Recife, Rio Mar Fortaleza, Riomar Recife, Shopping Leblon, Iguatemi Fortaleza e Salvador Shopping (submetido 30/11 sem Apple TV ➔ incluir ATV).<br>
-        • <strong>5 confirmar abertura iPlace:</strong> Boulevard Belém (TOD 12/11), Caxias (TOD 16/11), Beira Mar (TOD 26/11), Villa Romana (TOD 29/11) e Amazonas (TOD 04/12) ➔ <strong style="color:#b91c1c;">Data prevista de abertura ultrapassada; pendente confirmação formal da iPlace.</strong><br>
-        • <strong>0 AA pendente sem envio:</strong> Salvador Shopping realizou a 1ª submissão em 30/11 sem Apple TV (em adequação).<br>
-        • <strong>3 pré-abertura:</strong> Park Brasília (08/12 - amanhã, sem SFF) + Brasília Shopping e Manauara (a confirmar).
+        • <strong>7 em adequação iPlace:</strong> Barra Shopping Sul (substituir lightbox do logo por preta), Riosul (correções de 17/11), Shopping Recife, Rio Mar Fortaleza, Riomar Recife, Shopping Leblon (Resp: Apple) e Iguatemi Fortaleza.<br>
+        • <strong>3 AA pendente (lojas abertas):</strong> Salvador Shopping (submetido 30/11 sem Apple TV ➔ incluir ATV), Boulevard Belém (aberta 25/11 ➔ enviar AA) e Caxias do Sul (aberta 04/12 ➔ enviar AA).<br>
+        • <strong>5 pré-abertura (cronograma atualizado):</strong> Villa Romana Florianópolis (10/12), Beira Mar Shopping (15/12), Amazonas Shopping (18/12), Shopping Manauara (04/02/2027) e Brasília Shopping (a definir).
       </div>
     </div>
 
@@ -911,26 +907,24 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
       <input type="text" class="search-input" id="search-input" placeholder="Buscar por loja ou Apple ID..." oninput="applyFilters()">
     </div>
 
-    <select class="filter-select" id="status-filter" onchange="applyFilters()">
+        <select class="filter-select" id="status-filter" onchange="applyFilters()">
       <option value="">Todos os Status AA</option>
       <option value="AA Aprovado">AA Aprovado (2)</option>
       <option value="Em validação Apple">Em validação Apple (1)</option>
-      <option value="Em adequação iPlace">Em adequação iPlace (9)</option>
-      <option value="Confirmar Abertura (iPlace)">Confirmar Abertura (iPlace) (5)</option>
-      <option value="AA pendente">AA pendente (Loja Aberta) (0)</option>
-      <option value="Pré-Abertura">Pré-Abertura (3)</option>
+      <option value="Em adequação iPlace">Em adequação iPlace (8)</option>
+      <option value="AA pendente">AA pendente (Lojas Abertas) (3)</option>
+      <option value="Pré-Abertura">Pré-Abertura (5)</option>
     </select>
 
-    <select class="filter-select" id="urgency-filter" onchange="applyFilters()">
+        <select class="filter-select" id="urgency-filter" onchange="applyFilters()">
       <option value="">Filtrar por Grupo / Ação</option>
       <option value="uy_25">🔸 2025 / UY (4 lojas)</option>
-      <option value="refit26">🔹 Refit 2026 (16 lojas)</option>
+      <option value="refit26">🔹 Refit 2026 (15 lojas)</option>
       <option value="approved">AA Aprovado (2 lojas)</option>
       <option value="validacao">Em Validação Apple (1 loja)</option>
-      <option value="adequacao">Em Adequação iPlace (9 lojas)</option>
-      <option value="confirmar">Confirmar Abertura (5 lojas)</option>
-      <option value="open_no_aa">Aberta sem envio de AA (0 lojas)</option>
-      <option value="pre_opening">Inaugurações Previstas / A Definir (3 lojas)</option>
+      <option value="adequacao">Em Adequação iPlace (8 lojas)</option>
+      <option value="open_no_aa">AA pendente / Lojas Abertas (3 lojas)</option>
+      <option value="pre_opening">Inaugurações Previstas / A Definir (5 lojas)</option>
     </select>
 
     <div style="margin-left: auto; display: flex; gap: 8px;">
@@ -1088,52 +1082,44 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
         </div>
       </div>
 
-      <!-- QUADRANTE 3: Refit 2026 -->
+            <!-- QUADRANTE 3: Refit 2026 -->
       <div class="card" style="border-top: 4px solid #0284c7; display: flex; flex-direction: column; padding: 16px;">
         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
-          <h2 style="margin: 0; color: #0369a1; font-size: 13.5px;">🔹 Refit 2026</h2>
+          <h2 style="margin: 0; color: #0369a1; font-size: 13.5px;">🔹 Refit 2026 (15 Lojas)</h2>
         </div>
-        <p class="card-desc" style="margin-bottom: 10px;">Lojas abertas, validações e adequações:</p>
+        <p class="card-desc" style="margin-bottom: 10px;">Lojas abertas, validações, adequações e inaugurações:</p>
         
         <div style="display: flex; flex-direction: column; gap: 8px; flex: 1;">
           <div style="background: #fff7ed; border: 1px solid #fed7aa; border-radius: 8px; padding: 10px;">
-            <div style="font-weight: 700; color: #9a3412; font-size: 11.5px;">8 em Adequação iPlace</div>
+            <div style="font-weight: 700; color: #9a3412; font-size: 11.5px;">7 em Adequação iPlace</div>
             <div style="font-size: 11px; color: #7c2d12; margin-top: 2px;">
-              • <strong>Barra Shopping Sul:</strong> Miami 18/11 ➔ substituir lightbox do logo AAR por preta (assinatura branca). iPlace questionou em 19/11 ➔ alinhar prazo.<br>
-              • <strong>Riosul Shopping:</strong> Não aprovado 13/11 e 16/11 (fotos, preçário, acessórios ATV, logo no caixa, ShopperTrak) ➔ correções enviadas 17/11.<br>
-              • <strong>Shopping Recife:</strong> Ajustes de A0 ➔ iPlace informou conclusão em 17/11; aguardando fotos.<br>
-              • <strong>Rio Mar Fortaleza:</strong> Reenviado 06/11 (revisão local: A3, alarmes APR, acessórios) ➔ fotos em alguns dias.<br>
+              • <strong>Barra Shopping Sul:</strong> Miami 18/11 ➔ substituir lightbox do logo AAR por preta (assinatura branca). Alinhar prazo.<br>
+              • <strong>Riosul Shopping:</strong> Não aprovado 13/11 e 16/11 (fotos, preçário, acessórios ATV, logo no caixa, ShopperTrak) ➔ aguardando fotos.<br>
+              • <strong>Shopping Recife:</strong> Ajustes de A0 concluídos em 17/11 ➔ aguardando fotos.<br>
+              • <strong>Rio Mar Fortaleza:</strong> Reenviado 06/11 (alarmes APR, A3, acessórios) ➔ fotos em alguns dias.<br>
               • <strong>Riomar Recife:</strong> Não aprovado 10/11 + Miami 16/11 (remover prateleira acima da TV) ➔ Previsão pendente.<br>
-              • <strong>Shopping Leblon:</strong> Miami sem comentários adicionais; pendentes correções locais e A0 nas juntas de vidro ➔ Previsão pendente.<br>
-              • <strong>Shopping Iguatemi Fortaleza:</strong> Não aprovado 10/11 (logo fachada, gráficos, iluminação, A0, easel) ➔ Previsão pendente.<br>
-              • <strong>Salvador Shopping:</strong> Submetido em 30/11 sem exposição de Apple TV ➔ iPlace deve incluir foto da Apple TV para seguirmos com o envio a Miami.
+              • <strong>Shopping Leblon:</strong> Miami sem comentários adicionais; pendentes correções locais e A0 nas juntas de vidro.<br>
+              • <strong>Shopping Iguatemi Fortaleza:</strong> Não aprovado 10/11 (logo fachada, gráficos, iluminação, A0, easel) ➔ Previsão pendente.
             </div>
           </div>
 
-          <div style="background: #fff5f5; border: 1px solid #fecaca; border-radius: 8px; padding: 10px;">
-            <div style="font-weight: 700; color: #991b1b; font-size: 11.5px;">5 Confirmar Abertura iPlace</div>
-            <div style="font-size: 11px; color: #7f1d1d; margin-top: 2px;">
-              • <strong>Boulevard Belém:</strong> TOD previsto 12/11/2026.<br>
-              • <strong>Iguatemi Caxias do Sul:</strong> TOD previsto 16/11/2026.<br>
-              • <strong>Beira Mar Shopping:</strong> TOD previsto 26/11/2026.<br>
-              • <strong>Villa Romana Florianópolis:</strong> TOD previsto 29/11/2026.<br>
-              • <strong>Amazonas Shopping:</strong> TOD previsto 04/12/2026.<br>
-              ➔ <strong>Ação iPlace:</strong> Confirmar formalmente se as lojas foram abertas ou comunicar alteração oficial de datas.
-            </div>
-          </div>
-
-          <div style="background: #fff5f5; border: 1px solid #fecaca; border-radius: 8px; padding: 10px;">
-            <div style="font-weight: 700; color: #15803d; font-size: 11.5px;">0 AA Pendente sem envio (Lojas Abertas)</div>
-            <div style="font-size: 11px; color: #7f1d1d; margin-top: 2px;">
-              • <strong>Salvador Shopping:</strong> 1ª submissão de AA realizada pela iPlace em 30/11/2026 (transferida para Adequação iPlace devido à ausência de Apple TV).
+          <div style="background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 10px;">
+            <div style="font-weight: 700; color: #92400e; font-size: 11.5px;">3 AA Pendente (Lojas Abertas)</div>
+            <div style="font-size: 11px; color: #78350f; margin-top: 2px;">
+              • <strong>Salvador Shopping (12/09):</strong> Submetido em 30/11 sem exposição de Apple TV ➔ iPlace deve incluir foto da Apple TV.<br>
+              • <strong>Boulevard Belém (25/11 ↗):</strong> Loja inaugurada no novo TOD ➔ iPlace enviar pacote inicial de AA.<br>
+              • <strong>Iguatemi Caxias do Sul (04/12):</strong> Loja inaugurada no novo TOD ➔ iPlace enviar pacote inicial de AA.
             </div>
           </div>
 
           <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px;">
-            <div style="font-weight: 700; color: #334155; font-size: 11.5px;">3 Pré-Abertura (Previstas / A Definir)</div>
+            <div style="font-weight: 700; color: #334155; font-size: 11.5px;">5 Pré-Abertura (Cronograma Dez/26 & Fev/27)</div>
             <div style="font-size: 11px; color: #475569; margin-top: 2px;">
-              • <strong>Dezembro:</strong> Park Brasília (08/12 - amanhã, SEM SFF).<br>
-              • <strong>A Definir:</strong> Brasília Shopping (negociação de ponto) e Shopping Manauara.<br>
+              • <strong>Villa Romana Florianópolis:</strong> Inauguração confirmada para <strong>10/12/2026</strong>.<br>
+              • <strong>Beira Mar Shopping:</strong> Inauguração confirmada para <strong>15/12/2026</strong>.<br>
+              • <strong>Amazonas Shopping AM:</strong> Inauguração confirmada para <strong>18/12/2026</strong>.<br>
+              • <strong>Shopping Manauara:</strong> Inauguração confirmada para <strong>04/02/2027</strong>.<br>
+              • <strong>Brasília Shopping:</strong> Mudança de ponto em negociação com o shopping (data a definir).<br>
               ➔ <strong>Regra:</strong> Comunicar no dia da abertura ou avisar alteração de data.
             </div>
           </div>
@@ -1258,7 +1244,7 @@ const RAW_DATA = [
   },
 
   // ── 3. EM ADEQUAÇÃO IPLACE ──
-    {
+  {
     id: "1559317",
     name: "IPLACE SHOPPING BARRA SALVADOR",
     group: "AA 2025",
@@ -1394,7 +1380,7 @@ const RAW_DATA = [
     id: "1685237",
     name: "IPLACE SHOPPING LEBLON",
     group: "Refit 2026",
-    resp: "iPlace",
+    resp: "Apple",
     status: "Em adequação iPlace",
     tod: "05/10/2026",
     round: 1,
@@ -1434,12 +1420,14 @@ const RAW_DATA = [
     noteClass: "adequacao",
     category: "adequacao"
   },
+
+  // ── 4. AA PENDENTE (LOJAS ABERTAS) ──
   {
     id: "2401400",
     name: "IPLACE SALVADOR SHOPPING",
     group: "Refit 2026",
     resp: "iPlace",
-    status: "Em adequação iPlace",
+    status: "AA pendente",
     tod: "12/09/2026",
     round: 1,
     sub1: "30/11/2026",
@@ -1451,22 +1439,18 @@ const RAW_DATA = [
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "1ª submissão enviada pela iPlace em 30/11/2026 sem exposição de Apple TV. Alinhado com a iPlace em 02/12 solicitando a inclusão da foto/exposição de Apple TV para seguirmos com o envio a Miami.",
-    statusClass: "badge-adequacao",
-    noteClass: "adequacao",
-    category: "adequacao"
+    notes: "1ª submissão enviada pela iPlace em 30/11/2026 sem exposição de Apple TV. Alinhado com a iPlace em 02/12 solicitando a inclusão da foto/exposição de Apple TV para envio a Miami.",
+    statusClass: "badge-orange",
+    noteClass: "neutral",
+    category: "open_no_aa"
   },
-
-  // ── 4. CONFIRMAR ABERTURA (IPLACE) ──
-
-  
   {
     id: "728139",
     name: "IPLACE BOULEVARD SHOPPING BELEM",
     group: "Refit 2026",
     resp: "iPlace",
-    status: "Confirmar Abertura (iPlace)",
-    tod: "12/11/2026",
+    status: "AA pendente",
+    tod: "25/11/2026 ↗",
     round: null,
     sub1: "",
     subUlt: "",
@@ -1477,83 +1461,17 @@ const RAW_DATA = [
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Pendente confirmação formal de abertura por parte da iPlace (TOD previsto: 12/11/2026).",
-    statusClass: "badge-scheduled",
-    noteClass: "alert",
-    category: "confirmar_abertura"
+    notes: "Loja inaugurada em 25/11/2026 (novo TOD reprogramado); pendente envio do pacote inicial de fotos/documentação de AA pela iPlace.",
+    statusClass: "badge-orange",
+    noteClass: "neutral",
+    category: "open_no_aa"
   },
   {
     id: "423032",
     name: "IPLACE IGUATEMI CAXIAS DO SUL",
     group: "Refit 2026",
     resp: "iPlace",
-    status: "Confirmar Abertura (iPlace)",
-    tod: "16/11/2026",
-    round: null,
-    sub1: "",
-    subUlt: "",
-    subMia: "",
-    fbMia: "",
-    fbIp: "",
-    retIp: "",
-    appAA: "",
-    sffSub: "",
-    sffApp: "",
-    notes: "TOD previsto era 16/11/2026 (Villagio Caxias) — pendente confirmação formal de abertura por parte da iPlace.",
-    statusClass: "badge-scheduled",
-    noteClass: "alert",
-    category: "confirmar_abertura"
-  },
-  {
-    id: "1695800",
-    name: "IPLACE BEIRA MAR SHOPPING",
-    group: "Refit 2026",
-    resp: "iPlace",
-    status: "Confirmar Abertura (iPlace)",
-    tod: "26/11/2026",
-    round: null,
-    sub1: "",
-    subUlt: "",
-    subMia: "",
-    fbMia: "",
-    fbIp: "",
-    retIp: "",
-    appAA: "",
-    sffSub: "",
-    sffApp: "",
-    notes: "TOD previsto era 26/11/2026 (Beiramar Shopping) — pendente confirmação formal de abertura por parte da iPlace.",
-    statusClass: "badge-scheduled",
-    noteClass: "alert",
-    category: "confirmar_abertura"
-  },
-  {
-    id: "452958",
-    name: "IPLACE IGUATEMI FLORIANOPOLIS (VILA ROMANA)",
-    group: "Refit 2026",
-    resp: "iPlace",
-    status: "Confirmar Abertura (iPlace)",
-    tod: "29/11/2026",
-    round: null,
-    sub1: "",
-    subUlt: "",
-    subMia: "",
-    fbMia: "",
-    fbIp: "",
-    retIp: "",
-    appAA: "",
-    sffSub: "",
-    sffApp: "",
-    notes: "TOD previsto era 29/11/2026 (Villa Romana) — pendente confirmação formal de abertura por parte da iPlace.",
-    statusClass: "badge-scheduled",
-    noteClass: "alert",
-    category: "confirmar_abertura"
-  },
-  {
-    id: "1652724",
-    name: "IPLACE AMAZONAS SHOPPING AM",
-    group: "Refit 2026",
-    resp: "iPlace",
-    status: "Confirmar Abertura (iPlace)",
+    status: "AA pendente",
     tod: "04/12/2026",
     round: null,
     sub1: "",
@@ -1565,20 +1483,20 @@ const RAW_DATA = [
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "TOD previsto era 04/12/2026 — pendente confirmação formal de abertura por parte da iPlace.",
-    statusClass: "badge-scheduled",
-    noteClass: "alert",
-    category: "confirmar_abertura"
+    notes: "Loja inaugurada em 04/12/2026 (Villagio Caxias); pendente envio do pacote inicial de fotos/documentação de AA pela iPlace.",
+    statusClass: "badge-orange",
+    noteClass: "neutral",
+    category: "open_no_aa"
   },
 
   // ── 5. PRÉ-ABERTURA ──
   {
-    id: "462902",
-    name: "IPLACE PARK SHOPPING BRASILIA (SEM SFF)",
+    id: "452958",
+    name: "IPLACE IGUATEMI FLORIANOPOLIS (VILA ROMANA)",
     group: "Refit 2026",
     resp: "iPlace",
     status: "Pré-Abertura",
-    tod: "08/12/2026",
+    tod: "10/12/2026",
     round: null,
     sub1: "",
     subUlt: "",
@@ -1587,9 +1505,53 @@ const RAW_DATA = [
     fbIp: "",
     retIp: "",
     appAA: "",
-    sffSub: "N/A",
-    sffApp: "N/A",
-    notes: "Inauguração prevista para 08/12/2026 (SEM SFF).",
+    sffSub: "",
+    sffApp: "",
+    notes: "Inauguração confirmada para 10/12/2026 (Villa Romana).",
+    statusClass: "badge-blue",
+    noteClass: "neutral",
+    category: "pre_opening"
+  },
+  {
+    id: "1695800",
+    name: "IPLACE BEIRA MAR SHOPPING",
+    group: "Refit 2026",
+    resp: "iPlace",
+    status: "Pré-Abertura",
+    tod: "15/12/2026",
+    round: null,
+    sub1: "",
+    subUlt: "",
+    subMia: "",
+    fbMia: "",
+    fbIp: "",
+    retIp: "",
+    appAA: "",
+    sffSub: "",
+    sffApp: "",
+    notes: "Inauguração confirmada para 15/12/2026 (Beiramar Shopping).",
+    statusClass: "badge-blue",
+    noteClass: "neutral",
+    category: "pre_opening"
+  },
+  {
+    id: "1652724",
+    name: "IPLACE AMAZONAS SHOPPING AM",
+    group: "Refit 2026",
+    resp: "iPlace",
+    status: "Pré-Abertura",
+    tod: "18/12/2026",
+    round: null,
+    sub1: "",
+    subUlt: "",
+    subMia: "",
+    fbMia: "",
+    fbIp: "",
+    retIp: "",
+    appAA: "",
+    sffSub: "",
+    sffApp: "",
+    notes: "Inauguração confirmada para 18/12/2026.",
     statusClass: "badge-blue",
     noteClass: "neutral",
     category: "pre_opening"
@@ -1622,7 +1584,7 @@ const RAW_DATA = [
     group: "Refit 2026",
     resp: "iPlace",
     status: "Pré-Abertura",
-    tod: "—",
+    tod: "04/02/2027",
     round: null,
     sub1: "",
     subUlt: "",
@@ -1633,8 +1595,8 @@ const RAW_DATA = [
     appAA: "",
     sffSub: "",
     sffApp: "",
-    notes: "Data de inauguração a confirmar conjuntamente.",
-    statusClass: "badge-gray",
+    notes: "Inauguração confirmada para 04/02/2027.",
+    statusClass: "badge-blue",
     noteClass: "neutral",
     category: "pre_opening"
   }
@@ -1647,7 +1609,7 @@ let sortAsc = true;
 
 function parseDateVal(dStr) {
   if (!dStr || dStr === '—' || dStr === '-') return new Date(9999, 11, 31).getTime();
-  const clean = dStr.replace('↑', '').trim();
+  const clean = dStr.replace('↑', '').replace('↗', '').trim();
   const parts = clean.split('/');
   if (parts.length === 3) {
     return new Date(parseInt(parts[2]), parseInt(parts[1]) - 1, parseInt(parts[0])).getTime();
@@ -1677,7 +1639,7 @@ function setQuickFilter(type) {
                  type === 'approved' ? 'chip-approved' :
                  type === 'validacao' ? 'chip-validacao' :
                  type === 'adequacao' ? 'chip-adequacao' :
-                 type === 'confirmar' ? 'chip-confirmar' :
+                 
                  type === 'open_no_aa' ? 'chip-open' : 'chip-pre';
   const el = document.getElementById(chipId);
   if (el) el.classList.add('active');
@@ -1800,10 +1762,9 @@ function getStatusRank(status) {
   if (status.includes('Aprovado')) return 1;
   if (status.includes('validação')) return 2;
   if (status.includes('adequação')) return 3;
-  if (status.includes('Confirmar Abertura')) return 4;
-  if (status.includes('pendente')) return 5;
-  if (status.includes('Pré-Abertura')) return 6;
-  return 7;
+  if (status.includes('pendente')) return 4;
+  if (status.includes('Pré-Abertura')) return 5;
+  return 6;
 }
 
 function sortTable(colIdx) {
