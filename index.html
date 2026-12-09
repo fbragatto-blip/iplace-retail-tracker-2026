@@ -813,11 +813,11 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
       <div class="stat-lbl">Total Lojas</div>
     </div>
     <div class="stat-card" style="border-top: 3px solid var(--green);">
-      <div class="stat-num" style="color:var(--green-dark);" id="st-app">2</div>
+      <div class="stat-num" style="color:var(--green-dark);" id="st-app">3</div>
       <div class="stat-lbl">AA Aprovado</div>
     </div>
     <div class="stat-card" style="border-top: 3px solid var(--blue);">
-      <div class="stat-num" style="color:var(--blue);" id="st-val">1</div>
+      <div class="stat-num" style="color:var(--blue);" id="st-val">0</div>
       <div class="stat-lbl">Em Validação Apple</div>
     </div>
     <div class="stat-card" style="border-top: 3px solid var(--purple);">
@@ -860,7 +860,7 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
   
   <div class="priority-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; font-size: 11.5px; line-height: 1.6;">
     
-    <!-- 2025 / UY -->
+        <!-- 2025 / UY -->
     <div style="background: #fdf2f8; border: 1px solid #fbcfe8; border-radius: 8px; padding: 12px; display: flex; flex-direction: column;">
       <div style="font-weight: 800; color: #9d174d; margin-bottom: 6px; font-size: 12px;">
         🔸 2025 / UY
@@ -869,9 +869,9 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
         <div style="background:#fef2f2; border:1px solid #fecaca; border-left:3px solid #dc2626; border-radius:6px; padding:8px 10px; margin-bottom:8px; color:#7f1d1d;">
           ⚠️ <strong>Fechamento de Quarter:</strong> Os prazos iniciais de 2025/UY para processamento de pagamentos neste quarter foram ultrapassados para as pendências restantes. Qualquer submissão agora depende de alinhamento com Finanças / Regional para definição de pagamentos e análise de reembolso.
         </div>
-                • <strong>Barra Salvador (1559317):</strong> Aguardando formalização do time de que o balcão cinza está aprovado (indicação inicial de que não será bloqueador). Para seguir com a aprovação, a iPlace deve priorizar os ajustes na fachada e no A0 da vitrine. Submissão do SFF postergada para o próximo semestre.<br>
-        • <strong>Nuevo Centro, Uruguai (4284227):</strong> Antenas de alarme removidas pela iPlace (clearance de 1,50 m atendido). Nova foto em alta resolução enviada pela iPlace em 07/12 e submetida à Apple Miami (Yanine) em 08/12/2026 ➔ <strong style="color:#0369a1;">Ação Apple: Aguardando validação final de Miami para emissão da aprovação do AA.</strong>
-        <div style="margin-top:6px; color:#7f1d1d;"><strong>Atenção operacional:</strong> Concluir a aprovação de Nuevo Centro e os ajustes físicos de Barra Salvador para destravar os processos.</div>
+        • <strong>Nuevo Centro, Uruguai (4284227):</strong> <strong style="color:#15803d;">AA Aprovado pela Apple em 08/12/2026</strong> após remoção das antenas de alarme e validação das fotos de clearance por Miami (Yanine) ➔ Pendente submissão do SFF pela iPlace.<br>
+        • <strong>Barra Salvador (1559317):</strong> Aguardando formalização do time de que o balcão cinza está aprovado (indicação inicial de que não será bloqueador). Para seguir com a aprovação, a iPlace deve priorizar os ajustes na fachada e no A0 da vitrine. Submissão do SFF postergada para o próximo semestre.<br>
+        <div style="margin-top:6px; color:#15803d;"><strong>Conquista:</strong> Nuevo Centro aprovado com sucesso! Resta agora apenas Barra Salvador em adequação para 2025/UY.</div>
       </div>
     </div>
 
@@ -912,8 +912,8 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
 
         <select class="filter-select" id="status-filter" onchange="applyFilters()">
       <option value="">Todos os Status AA</option>
-      <option value="AA Aprovado">AA Aprovado (2)</option>
-      <option value="Em validação Apple">Em validação Apple (1)</option>
+      <option value="AA Aprovado">AA Aprovado (3)</option>
+      <option value="Em validação Apple">Em validação Apple (0)</option>
       <option value="Em adequação iPlace">Em adequação iPlace (8)</option>
       <option value="AA pendente">AA pendente (Lojas Abertas) (3)</option>
       <option value="Pré-Abertura">Pré-Abertura (5)</option>
@@ -923,8 +923,8 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
       <option value="">Filtrar por Grupo / Ação</option>
       <option value="uy_25">🔸 2025 / UY (4 lojas)</option>
       <option value="refit26">🔹 Refit 2026 (15 lojas)</option>
-      <option value="approved">AA Aprovado (2 lojas)</option>
-      <option value="validacao">Em Validação Apple (1 loja)</option>
+      <option value="approved">AA Aprovado (3 lojas)</option>
+      <option value="validacao">Em Validação Apple (0 lojas)</option>
       <option value="adequacao">Em Adequação iPlace (8 lojas)</option>
       <option value="open_no_aa">AA pendente / Lojas Abertas (3 lojas)</option>
       <option value="pre_opening">Inaugurações Previstas / A Definir (5 lojas)</option>
@@ -946,10 +946,10 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
       Todas as Lojas <span class="chip-badge" id="c-all">20</span>
     </div>
     <div class="pipe-chip" onclick="setQuickFilter('approved')" id="chip-approved">
-      <span class="pipe-dot" style="background:var(--green);"></span> AA Aprovado <span class="chip-badge">2</span>
+      <span class="pipe-dot" style="background:var(--green);"></span> AA Aprovado <span class="chip-badge">3</span>
     </div>
     <div class="pipe-chip" onclick="setQuickFilter('validacao')" id="chip-validacao">
-      <span class="pipe-dot" style="background:var(--blue);"></span> Em Validação Apple <span class="chip-badge">1</span>
+      <span class="pipe-dot" style="background:var(--blue);"></span> Em Validação Apple <span class="chip-badge">0</span>
     </div>
     <div class="pipe-chip" onclick="setQuickFilter('adequacao')" id="chip-adequacao">
       <span class="pipe-dot" style="background:var(--purple);"></span> Em adequação iPlace <span class="chip-badge">9</span>
@@ -1017,35 +1017,32 @@ th.sorted-asc .sort-arrow, th.sorted-desc .sort-arrow { opacity: 1; color: var(-
     <!-- 3 QUADRANTES LADO A LADO: 25/UY -> APP -> 26 -->
     <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
       
-      <!-- QUADRANTE 1: 2025 / UY -->
+            <!-- QUADRANTE 1: 2025 / UY -->
       <div class="card" style="border-top: 4px solid #be185d; display: flex; flex-direction: column; padding: 16px;">
         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
           <h2 style="margin: 0; color: #9d174d; font-size: 13.5px;">🔸 2025 / UY</h2>
-          <span style="background: #fdf2f8; color: #be185d; border: 1px solid #fbcfe8; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 12px;">2 Lojas em Foco</span>
+          <span style="background: #fdf2f8; color: #be185d; border: 1px solid #fbcfe8; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 12px;">1 Pendência Ativa</span>
         </div>
-        <p class="card-desc" style="margin-bottom: 10px;">Status das pendências críticas de 2025 e Uruguai:</p>
+        <p class="card-desc" style="margin-bottom: 10px;">Status das pendências de 2025 e Uruguai:</p>
         <div style="background: #fef2f2; border: 1px solid #fecaca; border-left: 4px solid #dc2626; border-radius: 8px; padding: 10px; margin-bottom: 8px; font-size: 11px; color: #7f1d1d; line-height: 1.55;">
           ⚠️ <strong>Fechamento de Quarter:</strong> Os prazos contratuais de 2025/UY para processamento de pagamentos neste quarter foram ultrapassados para as pendências restantes. Qualquer submissão agora depende de alinhamento com Finanças / Regional para definição de pagamentos e análise de reembolso.
         </div>
         
         <div style="display: flex; flex-direction: column; gap: 8px; flex: 1;">
+          <div style="background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 10px;">
+            <div style="font-weight: 700; color: #15803d; font-size: 11.5px;">SHOPPING NUEVO CENTRO - URUGUAY (4284227) — AA APROVADO</div>
+            <div style="font-size: 11px; color: #166534; margin-top: 2px;">
+              Antenas de alarme removidas e clearance de 1,50 m atendido. Foto HD validada e <strong>AA Aprovado pela Apple Miami em 08/12/2026</strong>.<br>
+              ➔ <strong>Ação iPlace:</strong> Submeter SFF para análise de reembolso junto à equipe regional.
+            </div>
+          </div>
+
           <div style="background: #faf5ff; border: 1px solid #e9d5ff; border-radius: 8px; padding: 10px;">
-                        <div style="font-weight: 700; color: #6d28d9; font-size: 11.5px;">IPLACE SHOPPING BARRA SALVADOR (1559317)</div>
+            <div style="font-weight: 700; color: #6d28d9; font-size: 11.5px;">IPLACE SHOPPING BARRA SALVADOR (1559317)</div>
             <div style="font-size: 11px; color: #5b21b6; margin-top: 2px;">
               Aguardando formalização do time de que o balcão cinza está aprovado (indicação inicial de que não será um bloqueio para aprovação). Para seguir, a iPlace deve priorizar os ajustes na fachada (alinhamento dos logos) e no A0 da vitrine (centralização na junta).<br>
               ➔ <strong>Ação iPlace:</strong> Concluir ajustes de fachada e A0 e enviar novas fotos. Submissão do SFF postergada para o próximo semestre.
             </div>
-          </div>
-
-          <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; padding: 10px;">
-            <div style="font-weight: 700; color: #1e40af; font-size: 11.5px;">SHOPPING NUEVO CENTRO - URUGUAY (4284227)</div>
-            <div style="font-size: 11px; color: #1e3a8a; margin-top: 2px;">
-              Antenas de alarme removidas pela iPlace (clearance de 1,50 m atendido). Nova foto em alta resolução enviada pela iPlace em 07/12 e submetida à Apple Miami (Yanine) em 08/12/2026.<br>
-              ➔ <strong>Ação Apple:</strong> Aguardando validação final de Miami para emissão da aprovação do AA.
-            </div>
-          </div>
-          <div style="background: #fff; border: 1px dashed #fca5a5; border-radius: 8px; padding: 10px; font-size: 11px; color: #7f1d1d; line-height: 1.55;">
-            Concluir com urgência a validação de Nuevo Centro e os ajustes físicos de Barra Salvador para destravar os processos.
           </div>
         </div>
       </div>
@@ -1222,29 +1219,31 @@ const RAW_DATA = [
     category: "approved"
   },
 
-  // ── 2. EM VALIDAÇÃO APPLE ──
   {
     id: "4284227",
     name: "SHOPPING NUEVO CENTRO (Uruguay)",
     group: "Uruguay",
-    resp: "Apple",
-    status: "Em validação Apple",
+    resp: "iPlace",
+    status: "AA Aprovado",
     tod: "04/10/2024",
     round: 3,
     sub1: "31/10/2024",
-    subUlt: "08/12/2026",
-    subMia: "08/12/2026",
-    fbMia: "02/12/2026",
-    fbIp: "02/12/2026",
-    retIp: "08/12/2026",
-    appAA: "",
+    subUlt: "07/12/2026",
+    subMia: "07/12/2026",
+    fbMia: "08/12/2026",
+    fbIp: "08/12/2026",
+    retIp: "07/12/2026",
+    appAA: "08/12/2026",
     sffSub: "",
     sffApp: "",
-    notes: "Antenas de alarme removidas pela iPlace (clearance de 1,50 m atendido). Nova foto em alta resolução enviada pela iPlace em 07/12 e submetida à Apple Miami (Yanine) em 08/12/2026 para validação final do Appointment Audit.",
-    statusClass: "badge-blue",
-    noteClass: "miami",
-    category: "validacao"
+    notes: "Antenas de alarme removidas pela iPlace (clearance de 1,50 m atendido). Foto HD validada e AA Aprovado pela Apple Miami (Yanine) em 08/12/2026. Pendente submissão do SFF pela iPlace.",
+    statusClass: "badge-green",
+    noteClass: "neutral",
+    category: "approved"
   },
+
+  // ── 2. EM VALIDAÇÃO APPLE ──
+  
 
   // ── 3. EM ADEQUAÇÃO IPLACE ──
   {
